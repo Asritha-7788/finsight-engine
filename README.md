@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/finsight-banner.png" alt="FinSight Engine Banner" width="100%">
+  <img src="dashboard.png" alt="FinSight Engine Banner" width="100%">
 </p>
 
 <p align="center">
